@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#76ABAE;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #222831;
+}
+header{
+    padding: 20px;
+    background-color: #222831;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;   
+}
+nav a{
+    padding: 20px;
+    text-decoration: none;
+    background-color:#76ABAE;
+    border-radius: 6px;
+    margin: 5px;
+    color: #31363F;
+}
+nav a:hover {
+    color: white;
+}
+.hero{
+    padding: 20px;
+    background-color: #222831;
+    margin-top: 10px;
+    border-radius: 6px;
+    color: #76ABAE;
+    margin-bottom: 20px; 
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+.button-1{
+    padding: 16px 32px;
+    margin-top: 20px;
+    border-radius: 6px;
+    border: none;
+    background-color: #76ABAE;
+    font-size: 14px;
+    text-align: center;
+    transition: 0.4s;
+    cursor: pointer;
+}
+.button-1:hover {
+    background-color: #31363F;
+    color:white;
+}
+.about-me {
+    background-color: #EEEEEE;
+    padding: 20px;
+    border-radius: 6px;
+    margin-top: 10px;
+    color:#31363F;
+}
+
+.grid-cards{
+    display: grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.header-project {
+    padding: 20px;
+    margin-bottom: 10px;
+}
+.project-card {
+    background-color: #222831;
+    padding: 20px;
+    color: #76ABAE;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+.project-card:hover{
+    transform: translateY(-5px);
+}
+.form{
+    padding: 20px;
+    background-color: #222831;
+    color: #76ABAE;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+label{
+    display: block;
+    margin-top: 5px;
+    font-weight: bold;
+}
+input[type="text"], input[type="email"], textarea{
+   width: 100%;
+   padding: 10px;
+   margin-top: 5px;
+   margin-bottom: 15px;
+   border: 1px solid #ccc;
+   border-radius: 4px;
+   font-size: 1em;
+}
+button{
+    background-color: #76ABAE;
+    color: #222831;border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+button:hover{
+    background-color: #31363F;
+    color: white;
+}
+.header-contact {
+    padding: 20px;
+}
+footer{
+    text-align:center;
+    font-size: 0.9em;
+    color: black;
+    margin-top: 40px;
+}
